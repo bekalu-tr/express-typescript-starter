@@ -1,0 +1,29 @@
+//  tsconfig.json tells the TypeScript compiler how to process your TypeScript code and generate JavaScript.
+
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    //Purpose: Specifies which JavaScript version TypeScript should generate.
+    "module": "NodeNext",
+    //Purpose: Determines how TypeScript handles JavaScript modules.
+    //This tells TypeScript to follow Node.js's modern module system rules.
+    "moduleResolution": "NodeNext",
+    // Purpose: Determines how TypeScript finds imported modules and files.
+    "rootDir": "./src",
+    //Purpose: Tells TypeScript where your original TypeScript source files are located.
+    "outDir": "./dist",
+    //Purpose: Specifies where the compiled JavaScript files should be generated.
+    "strict": true,
+    //Purpose: Enables a group of strict TypeScript type-checking rules.
+    "esModuleInterop": true,
+    //Purpose: Improves compatibility when importing CommonJS modules using ES module import syntax.
+    "skipLibCheck": true,
+    //Purpose: Skips type-checking declaration files (.d.ts) from dependencies.
+    "forceConsistentCasingInFileNames": true,
+    //Purpose: Ensures that you use consistent capitalization when importing files.
+    "noEmitOnError": true
+    //Purpose: Prevents TypeScript from generating JavaScript output when compilation has errors.
+  },
+  "include": ["src"]
+  //Purpose: Specifies which files TypeScript should include in the compilation process
+}
